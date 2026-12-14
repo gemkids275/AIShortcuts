@@ -7,6 +7,8 @@ A fork of [WritingTools](https://github.com/theJayTea/WritingTools) by theJayTea
 [![Website](https://img.shields.io/badge/Website-aishortcuts.github.io-2563EB)](https://aishortcuts.github.io/)
 [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/gemkids)
 
+> **Need text from a screenshot?** [See Netra for Windows in action](https://netrasnap.com/?utm_source=aishortcuts_github#workflow). It uses on-device OCR to extract text you can’t select, then lets you copy or translate it. Sign up on the site for launch updates.
+
 <p align="center">
   <img src="docs/media/windows-proofread.gif" alt="Windows: select text, press the hotkey, choose Proofread" width="49%">
   <img src="docs/media/macos-proofread.gif" alt="macOS: select text, press the hotkey, choose a command" width="49%">
